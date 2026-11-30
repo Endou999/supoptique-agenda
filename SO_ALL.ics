@@ -599,6 +599,14 @@ SUMMARY:Jury 1A Semestre 6 Final - salle Chavel - Jury 1A Semestre 6 Final - Jur
 UID:EvtEcole_621
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Matière : Optique ondulatoire - Optique physique\nType : Cours magistral\nCode : 5N-025-PHO\nGroupe : Tous les étudiants\nIntervenant(s) : JOSSE Vincent\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20261015T083000Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20261015T070000Z
+SUMMARY:Optique ondulatoire - Optique physique (CM)
+UID:ApEdtElv_70032
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Matière : Optoélectronique\nType : Travaux dirigés\nCode : 5N-027-SCI\nGroupe : 1A Groupe 4\nIntervenant(s) : VILLEMEJANE Julien\nSalle(s) : Salle S2.14
 DTEND:20261216T143000Z
 LOCATION:Salle S2.14
@@ -1594,6 +1602,14 @@ SUMMARY:Maths & Signal 1 (CM)
 UID:ApEdtElv_66831
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Matière : Optique ondulatoire - Optique physique\nType : Cours magistral\nCode : 5N-025-PHO\nGroupe : Tous les étudiants\nIntervenant(s) : JOSSE Vincent\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20261014T151500Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20261014T134500Z
+SUMMARY:Optique ondulatoire - Optique physique (CM)
+UID:ApEdtElv_67032
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Matière : Mathématiques & signal 1\nType : Cours magistral\nCode : 5N-029-SCI\nGroupe : Tous les étudiants\nIntervenant(s) : GOUDAIL François\nSalle(s) : Amphithéâtre Palaiseau
 DTEND:20261007T151500Z
 LOCATION:Amphithéâtre Palaiseau
@@ -1650,12 +1666,12 @@ SUMMARY:Présentation des sites - 1A S5 Réunion et Présentation (CM)
 UID:ApEdtElv_70030
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Matière : Optique ondulatoire - Optique physique\nType : Cours magistral\nCode : 5N-025-PHO\nGroupe : Tous les étudiants\nIntervenant(s) : JOSSE Vincent\nSalle(s) : Amphithéâtre Palaiseau
-DTEND:20261015T083000Z
+DESCRIPTION:Matière : Présentation de la 2AP - 1A S5 Réunion et Présentation\nType : Présentation\nCode : N-000-FHP\nGroupe : Tous les étudiants\nIntervenant(s) : BOFFETY Matthieu\, MOREAU Julien\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20261217T115000Z
 LOCATION:Amphithéâtre Palaiseau
-DTSTART:20261015T070000Z
-SUMMARY:Optique ondulatoire - Optique physique (CM)
-UID:ApEdtElv_70032
+DTSTART:20261217T112000Z
+SUMMARY:Présentation de la 2AP - 1A S5 Réunion et Présentation (CM)
+UID:ApEdtElv_70701
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Matière : Mécanique quantique\nType : Travaux dirigés\nCode : 5N-024-PHY\nGroupe : 1A Groupe 4\nIntervenant(s) : Tremblier Guillaume\nSalle(s) : Salle S2.14
@@ -1664,14 +1680,6 @@ LOCATION:Salle S2.14
 DTSTART:20261113T130000Z
 SUMMARY:Mécanique quantique (TD)
 UID:ApEdtElv_69282
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Matière : Optique ondulatoire - Optique physique\nType : Cours magistral\nCode : 5N-025-PHO\nGroupe : Tous les étudiants\nIntervenant(s) : JOSSE Vincent\nSalle(s) : Amphithéâtre Palaiseau
-DTEND:20261014T151500Z
-LOCATION:Amphithéâtre Palaiseau
-DTSTART:20261014T134500Z
-SUMMARY:Optique ondulatoire - Optique physique (CM)
-UID:ApEdtElv_67032
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Matière : Présentation de la médiathèque - 1A S5 Réunion et Présentation\nType : Présentation\nCode : N-000-FHP\nGroupe : Tous les étudiants\nIntervenant(s) : EDWARDS Marie Laure\nSalle(s) : Amphithéâtre Palaiseau
