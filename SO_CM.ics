@@ -12,20 +12,148 @@ SUMMARY:Mathématiques & signal 2 (CM)
 UID:ApEdtElv_69279
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Matière : CM Lasers\nType : Cours magistral\nCode : 6N-069-PHO\nGroupe : Tous les étudiants\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20270120T143000Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20270120T130000Z
+SUMMARY:CM Lasers (CM)
+UID:ApEdtElv_71396
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : CM Lasers\nType : Cours magistral\nCode : 6N-069-PHO\nGroupe : Tous les étudiants\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20270127T143000Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20270127T130000Z
+SUMMARY:CM Lasers (CM)
+UID:ApEdtElv_71397
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : CM Lasers\nType : Cours magistral\nCode : 6N-069-PHO\nGroupe : Tous les étudiants\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20270203T143000Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20270203T130000Z
+SUMMARY:CM Lasers (CM)
+UID:ApEdtElv_71398
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : CM Lasers\nType : Cours magistral\nCode : 6N-069-PHO\nGroupe : Tous les étudiants\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20270210T143000Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20270210T130000Z
+SUMMARY:CM Lasers (CM)
+UID:ApEdtElv_71399
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : Mécanique quantique\nType : Cours magistral\nCode : 5N-024-PHY\nGroupe : Tous les étudiants\nIntervenant(s) : TUALLE BROURI Rosa\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20261019T133000Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20261019T120000Z
+SUMMARY:Mécanique quantique (CM)
+UID:ApEdtElv_67230
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : Mécanique quantique\nType : Cours magistral\nCode : 5N-024-PHY\nGroupe : Tous les étudiants\nIntervenant(s) : TUALLE BROURI Rosa\nSalle(s) : Auditorium Palaiseau
+DTEND:20261109T143000Z
+LOCATION:Auditorium Palaiseau
+DTSTART:20261109T130000Z
+SUMMARY:Mécanique quantique (CM)
+UID:ApEdtElv_70488
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : Mathématiques & signal 2\nType : Cours magistral\nCode : 5N-085-SCI\nGroupe : Tous les étudiants\nIntervenant(s) : PISSONDES Jean-Claude\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20261118T161500Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20261118T144500Z
+SUMMARY:Mathématiques & signal 2 (CM)
+UID:ApEdtElv_70489
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : CM Polarisation\nType : Cours magistral\nCode : 6N-070-PHO\nGroupe : Tous les étudiants\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20270428T101500Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20270428T084500Z
+SUMMARY:CM Polarisation (CM)
+UID:ApEdtElv_71350
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : Optique ondulatoire - Optique physique\nType : Cours magistral\nCode : 5N-025-PHO\nGroupe : Tous les étudiants\nIntervenant(s) : JOSSE Vincent\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20261016T101500Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20261016T084500Z
+SUMMARY:Optique ondulatoire - Optique physique (CM)
+UID:ApEdtElv_70354
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : CM Polarisation\nType : Cours magistral\nCode : 6N-070-PHO\nGroupe : Tous les étudiants\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20270204T111500Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20270204T094500Z
+SUMMARY:CM Polarisation (CM)
+UID:ApEdtElv_71342
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : CM Polarisation\nType : Cours magistral\nCode : 6N-070-PHO\nGroupe : Tous les étudiants\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20270211T111500Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20270211T094500Z
+SUMMARY:CM Polarisation (CM)
+UID:ApEdtElv_71343
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : CM Polarisation\nType : Cours magistral\nCode : 6N-070-PHO\nGroupe : Tous les étudiants\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20270304T111500Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20270304T094500Z
+SUMMARY:CM Polarisation (CM)
+UID:ApEdtElv_71344
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : CM Polarisation\nType : Cours magistral\nCode : 6N-070-PHO\nGroupe : Tous les étudiants\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20270311T111500Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20270311T094500Z
+SUMMARY:CM Polarisation (CM)
+UID:ApEdtElv_71345
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : CM Polarisation\nType : Cours magistral\nCode : 6N-070-PHO\nGroupe : Tous les étudiants\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20270325T111500Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20270325T094500Z
+SUMMARY:CM Polarisation (CM)
+UID:ApEdtElv_71346
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : CM Polarisation\nType : Cours magistral\nCode : 6N-070-PHO\nGroupe : Tous les étudiants\nSalle(s) : Auditorium Palaiseau
+DTEND:20270402T101500Z
+LOCATION:Auditorium Palaiseau
+DTSTART:20270402T084500Z
+SUMMARY:CM Polarisation (CM)
+UID:ApEdtElv_71347
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : CM Polarisation\nType : Cours magistral\nCode : 6N-070-PHO\nGroupe : Tous les étudiants\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20270421T101500Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20270421T084500Z
+SUMMARY:CM Polarisation (CM)
+UID:ApEdtElv_71348
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : CM Polarisation\nType : Cours magistral\nCode : 6N-070-PHO\nGroupe : Tous les étudiants\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20270505T101500Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20270505T084500Z
+SUMMARY:CM Polarisation (CM)
+UID:ApEdtElv_71349
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Matière : Mécanique quantique\nType : Cours magistral\nCode : 5N-024-PHY\nGroupe : Tous les étudiants\nIntervenant(s) : TUALLE BROURI Rosa\nSalle(s) : Amphithéâtre Palaiseau
 DTEND:20261012T151500Z
 LOCATION:Amphithéâtre Palaiseau
 DTSTART:20261012T134500Z
 SUMMARY:Mécanique quantique (CM)
 UID:ApEdtElv_67210
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Matière : Optique ondulatoire - Optique physique\nType : Cours magistral\nCode : 5N-025-PHO\nGroupe : Tous les étudiants\nIntervenant(s) : JOSSE Vincent\nSalle(s) : Amphithéâtre Palaiseau
-DTEND:20261001T101500Z
-LOCATION:Amphithéâtre Palaiseau
-DTSTART:20261001T084500Z
-SUMMARY:Optique ondulatoire - Optique physique (CM)
-UID:ApEdtElv_66990
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Matière : Mécanique quantique\nType : Cours magistral\nCode : 5N-024-PHY\nGroupe : Tous les étudiants\nIntervenant(s) : TUALLE BROURI Rosa\nSalle(s) : Amphithéâtre Palaiseau
@@ -76,14 +204,6 @@ SUMMARY:Mécanique quantique (CM)
 UID:ApEdtElv_67219
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Matière : Présentation psychologue - Odile Feuillatre - 1A S5 Réunion et Présentation\nType : Présentation\nCode : N-000-FHP\nGroupe : Tous les étudiants\nSalle(s) : Amphithéâtre Palaiseau
-DTEND:20260917T104500Z
-LOCATION:Amphithéâtre Palaiseau
-DTSTART:20260917T101500Z
-SUMMARY:Présentation psychologue - Odile Feuillatre - 1A S5 Réunion et Présentation (CM)
-UID:ApEdtElv_69419
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Matière : Optique instrumentale\nType : Cours magistral\nCode : 5N-022-PHO\nGroupe : Tous les étudiants\nIntervenant(s) : DE ROSSI Sébastien\nSalle(s) : Amphithéâtre Palaiseau
 DTEND:20261014T133000Z
 LOCATION:Amphithéâtre Palaiseau
@@ -100,30 +220,6 @@ SUMMARY:Optique instrumentale (CM)
 UID:ApEdtElv_67333
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Matière : Présentation des sites - 1A S5 Réunion et Présentation\nType : Présentation\nCode : N-000-FHP\nGroupe : Tous les étudiants\nSalle(s) : Amphithéâtre Palaiseau
-DTEND:20261015T101500Z
-LOCATION:Amphithéâtre Palaiseau
-DTSTART:20261015T084500Z
-SUMMARY:Présentation des sites - 1A S5 Réunion et Présentation (CM)
-UID:ApEdtElv_70030
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Matière : Optique ondulatoire - Optique physique\nType : Cours magistral\nCode : 5N-025-PHO\nGroupe : Tous les étudiants\nIntervenant(s) : PAPAGIANNOULI Eirini\nSalle(s) : Amphithéâtre Palaiseau
-DTEND:20261211T111500Z
-LOCATION:Amphithéâtre Palaiseau
-DTSTART:20261211T094500Z
-SUMMARY:Optique ondulatoire - Optique physique (CM)
-UID:ApEdtElv_66980
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Matière : Optique ondulatoire - Optique physique\nType : Cours magistral\nCode : 5N-025-PHO\nGroupe : Tous les étudiants\nIntervenant(s) : JOSSE Vincent\nSalle(s) : Amphithéâtre Palaiseau
-DTEND:20261015T083000Z
-LOCATION:Amphithéâtre Palaiseau
-DTSTART:20261015T070000Z
-SUMMARY:Optique ondulatoire - Optique physique (CM)
-UID:ApEdtElv_70032
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Matière : Optique instrumentale\nType : Cours magistral\nCode : 5N-022-PHO\nGroupe : Tous les étudiants\nIntervenant(s) : DE ROSSI Sébastien\nSalle(s) : Amphithéâtre Palaiseau
 DTEND:20260911T101500Z
 LOCATION:Amphithéâtre Palaiseau
@@ -138,14 +234,6 @@ LOCATION:Amphithéâtre Palaiseau
 DTSTART:20260909T120000Z
 SUMMARY:Optique instrumentale (CM)
 UID:ApEdtElv_67584
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Matière : Optique instrumentale\nType : Cours magistral\nCode : 5N-022-PHO\nGroupe : Tous les étudiants\nIntervenant(s) : DE ROSSI Sébastien\nSalle(s) : Amphithéâtre Palaiseau
-DTEND:20260916T133000Z
-LOCATION:Amphithéâtre Palaiseau
-DTSTART:20260916T120000Z
-SUMMARY:Optique instrumentale (CM)
-UID:ApEdtElv_69183
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Matière : Mécanique quantique\nType : Cours magistral\nCode : 5N-024-PHY\nGroupe : Tous les étudiants\nIntervenant(s) : TUALLE BROURI Rosa\nSalle(s) : Amphithéâtre Palaiseau
@@ -180,6 +268,437 @@ SUMMARY:Mécanique quantique (CM)
 UID:ApEdtElv_67209
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Matière : CM Électromagnétisme\nType : Cours magistral\nCode : 6N-072-PHY\nGroupe : Tous les étudiants\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20270222T161500Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20270222T144500Z
+SUMMARY:CM Électromagnétisme (CM)
+UID:ApEdtElv_71450
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : CM Électromagnétisme\nType : Cours magistral\nCode : 6N-072-PHY\nGroupe : Tous les étudiants\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20270301T161500Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20270301T144500Z
+SUMMARY:CM Électromagnétisme (CM)
+UID:ApEdtElv_71451
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : CM Électromagnétisme\nType : Cours magistral\nCode : 6N-072-PHY\nGroupe : Tous les étudiants\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20270419T151500Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20270419T134500Z
+SUMMARY:CM Électromagnétisme (CM)
+UID:ApEdtElv_71453
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : CM Électromagnétisme\nType : Cours magistral\nCode : 6N-072-PHY\nGroupe : Tous les étudiants\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20270322T161500Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20270322T144500Z
+SUMMARY:CM Électromagnétisme (CM)
+UID:ApEdtElv_71452
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : CM Électromagnétisme\nType : Cours magistral\nCode : 6N-072-PHY\nGroupe : Tous les étudiants\nSalle(s) : Auditorium Palaiseau
+DTEND:20270308T161500Z
+LOCATION:Auditorium Palaiseau
+DTSTART:20270308T144500Z
+SUMMARY:CM Électromagnétisme (CM)
+UID:ApEdtElv_71455
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : Optoélectronique\nType : Cours magistral\nCode : 5N-027-SCI\nGroupe : Tous les étudiants\nIntervenant(s) : VILLEMEJANE Julien\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20261012T133000Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20261012T120000Z
+SUMMARY:Optoélectronique (CM)
+UID:ApEdtElv_67576
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : Optique ondulatoire - Optique physique\nType : Cours magistral\nCode : 5N-025-PHO\nGroupe : Tous les étudiants\nIntervenant(s) : CLÉMENT David\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20260911T133000Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20260911T120000Z
+SUMMARY:Optique ondulatoire - Optique physique (CM)
+UID:ApEdtElv_67578
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : Optique ondulatoire - Optique physique\nType : Cours magistral\nCode : 5N-025-PHO\nGroupe : Tous les étudiants\nIntervenant(s) : CLÉMENT David\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20260910T101500Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20260910T084500Z
+SUMMARY:Optique ondulatoire - Optique physique (CM)
+UID:ApEdtElv_67579
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : CM Électromagnétisme\nType : Cours magistral\nCode : 6N-072-PHY\nGroupe : Tous les étudiants\nSalle(s) : Auditorium Palaiseau
+DTEND:20270118T161500Z
+LOCATION:Auditorium Palaiseau
+DTSTART:20270118T144500Z
+SUMMARY:CM Électromagnétisme (CM)
+UID:ApEdtElv_71446
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : CM Électromagnétisme\nType : Cours magistral\nCode : 6N-072-PHY\nGroupe : Tous les étudiants\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20270125T161500Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20270125T144500Z
+SUMMARY:CM Électromagnétisme (CM)
+UID:ApEdtElv_71447
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : CM Électromagnétisme\nType : Cours magistral\nCode : 6N-072-PHY\nGroupe : Tous les étudiants\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20270201T161500Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20270201T144500Z
+SUMMARY:CM Électromagnétisme (CM)
+UID:ApEdtElv_71448
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : CM Électromagnétisme\nType : Cours magistral\nCode : 6N-072-PHY\nGroupe : Tous les étudiants\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20270208T161500Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20270208T144500Z
+SUMMARY:CM Électromagnétisme (CM)
+UID:ApEdtElv_71449
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : Optique ondulatoire - Optique physique\nType : Cours magistral\nCode : 5N-025-PHO\nGroupe : Tous les étudiants\nIntervenant(s) : JOSSE Vincent\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20261021T133000Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20261021T120000Z
+SUMMARY:Optique ondulatoire - Optique physique (CM)
+UID:ApEdtElv_70435
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : Optique ondulatoire - Optique physique\nType : Cours magistral\nCode : 5N-025-PHO\nGroupe : Tous les étudiants\nIntervenant(s) : JOSSE Vincent\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20261023T101500Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20261023T084500Z
+SUMMARY:Optique ondulatoire - Optique physique (CM)
+UID:ApEdtElv_70436
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : Optique ondulatoire - Optique physique\nType : Cours magistral\nCode : 5N-025-PHO\nGroupe : Tous les étudiants\nIntervenant(s) : CLÉMENT David\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20260918T101500Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20260918T084500Z
+SUMMARY:Optique ondulatoire - Optique physique (CM)
+UID:ApEdtElv_66968
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : Optique ondulatoire - Optique physique\nType : Cours magistral\nCode : 5N-025-PHO\nGroupe : Tous les étudiants\nIntervenant(s) : CLÉMENT David\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20260925T101500Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20260925T084500Z
+SUMMARY:Optique ondulatoire - Optique physique (CM)
+UID:ApEdtElv_66969
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : CM Interfaçage numérique\nType : Cours magistral\nCode : 6N-047-SCI\nGroupe : 1A Groupe 4\nIntervenant(s) : VILLEMEJANE Julien\nSalle(s) : Auditorium Palaiseau
+DTEND:20270122T143000Z
+LOCATION:Auditorium Palaiseau
+DTSTART:20270122T130000Z
+SUMMARY:CM Interfaçage numérique (CM)
+UID:ApEdtElv_70790
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : Présentation psychologue - Odile Feuillatre - 1A S5 Réunion et Présentation\nType : Présentation\nCode : N-000-FHP\nGroupe : Tous les étudiants\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20260917T104500Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20260917T101500Z
+SUMMARY:Présentation psychologue - Odile Feuillatre - 1A S5 Réunion et Présentation (CM)
+UID:ApEdtElv_69419
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : CM Physique du Semiconducteur\nType : Cours magistral\nCode : 6N-073-PHY\nGroupe : Tous les étudiants\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20270303T161500Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20270303T144500Z
+SUMMARY:CM Physique du Semiconducteur (CM)
+UID:ApEdtElv_71530
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : CM Physique du Semiconducteur\nType : Cours magistral\nCode : 6N-073-PHY\nGroupe : Tous les étudiants\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20270324T161500Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20270324T144500Z
+SUMMARY:CM Physique du Semiconducteur (CM)
+UID:ApEdtElv_71531
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : CM Physique du Semiconducteur\nType : Cours magistral\nCode : 6N-073-PHY\nGroupe : Tous les étudiants\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20270310T161500Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20270310T144500Z
+SUMMARY:CM Physique du Semiconducteur (CM)
+UID:ApEdtElv_71532
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : CM Physique du Semiconducteur\nType : Cours magistral\nCode : 6N-073-PHY\nGroupe : Tous les étudiants\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20270331T151500Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20270331T134500Z
+SUMMARY:CM Physique du Semiconducteur (CM)
+UID:ApEdtElv_71533
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : CM Physique du Semiconducteur\nType : Cours magistral\nCode : 6N-073-PHY\nGroupe : Tous les étudiants\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20270426T151500Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20270426T134500Z
+SUMMARY:CM Physique du Semiconducteur (CM)
+UID:ApEdtElv_71534
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : CM Lasers\nType : Cours magistral\nCode : 6N-069-PHO\nGroupe : Tous les étudiants\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20270303T143000Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20270303T130000Z
+SUMMARY:CM Lasers (CM)
+UID:ApEdtElv_71400
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : CM Lasers\nType : Cours magistral\nCode : 6N-069-PHO\nGroupe : Tous les étudiants\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20270310T143000Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20270310T130000Z
+SUMMARY:CM Lasers (CM)
+UID:ApEdtElv_71401
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : CM Lasers\nType : Cours magistral\nCode : 6N-069-PHO\nGroupe : Tous les étudiants\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20270324T143000Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20270324T130000Z
+SUMMARY:CM Lasers (CM)
+UID:ApEdtElv_71402
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : CM Lasers\nType : Cours magistral\nCode : 6N-069-PHO\nGroupe : Tous les étudiants\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20270331T133000Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20270331T120000Z
+SUMMARY:CM Lasers (CM)
+UID:ApEdtElv_71403
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : CM Lasers\nType : Cours magistral\nCode : 6N-069-PHO\nGroupe : Tous les étudiants\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20270421T133000Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20270421T120000Z
+SUMMARY:CM Lasers (CM)
+UID:ApEdtElv_71404
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : CM Lasers\nType : Cours magistral\nCode : 6N-069-PHO\nGroupe : Tous les étudiants\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20270428T133000Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20270428T120000Z
+SUMMARY:CM Lasers (CM)
+UID:ApEdtElv_71405
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : CM Lasers\nType : Cours magistral\nCode : 6N-069-PHO\nGroupe : Tous les étudiants\nSalle(s) : Auditorium Palaiseau
+DTEND:20270505T133000Z
+LOCATION:Auditorium Palaiseau
+DTSTART:20270505T120000Z
+SUMMARY:CM Lasers (CM)
+UID:ApEdtElv_71406
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : CM Lasers\nType : Cours magistral\nCode : 6N-069-PHO\nGroupe : Tous les étudiants\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20270426T133000Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20270426T120000Z
+SUMMARY:CM Lasers (CM)
+UID:ApEdtElv_71407
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : CM Traitement du Signal\nType : Cours magistral\nCode : 6N-074-SCI\nGroupe : Tous les étudiants\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20270125T143000Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20270125T130000Z
+SUMMARY:CM Traitement du Signal (CM)
+UID:ApEdtElv_71650
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : CM Traitement du Signal\nType : Cours magistral\nCode : 6N-074-SCI\nGroupe : Tous les étudiants\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20270201T143000Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20270201T130000Z
+SUMMARY:CM Traitement du Signal (CM)
+UID:ApEdtElv_71651
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : CM Traitement du Signal\nType : Cours magistral\nCode : 6N-074-SCI\nGroupe : Tous les étudiants\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20270208T143000Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20270208T130000Z
+SUMMARY:CM Traitement du Signal (CM)
+UID:ApEdtElv_71652
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : CM Traitement du Signal\nType : Cours magistral\nCode : 6N-074-SCI\nGroupe : Tous les étudiants\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20270222T143000Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20270222T130000Z
+SUMMARY:CM Traitement du Signal (CM)
+UID:ApEdtElv_71653
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : CM Traitement du Signal\nType : Cours magistral\nCode : 6N-074-SCI\nGroupe : Tous les étudiants\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20270301T143000Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20270301T130000Z
+SUMMARY:CM Traitement du Signal (CM)
+UID:ApEdtElv_71654
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : CM Traitement du Signal\nType : Cours magistral\nCode : 6N-074-SCI\nGroupe : Tous les étudiants\nSalle(s) : Auditorium Palaiseau
+DTEND:20270308T143000Z
+LOCATION:Auditorium Palaiseau
+DTSTART:20270308T130000Z
+SUMMARY:CM Traitement du Signal (CM)
+UID:ApEdtElv_71655
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : CM Traitement du Signal\nType : Cours magistral\nCode : 6N-074-SCI\nGroupe : Tous les étudiants\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20270322T143000Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20270322T130000Z
+SUMMARY:CM Traitement du Signal (CM)
+UID:ApEdtElv_71656
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : CM Traitement du Signal\nType : Cours magistral\nCode : 6N-074-SCI\nGroupe : Tous les étudiants\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20270419T133000Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20270419T120000Z
+SUMMARY:CM Traitement du Signal (CM)
+UID:ApEdtElv_71657
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : CM Interfaçage numérique\nType : Cours magistral\nCode : 6N-047-SCI\nGroupe : Tous les étudiants\nIntervenant(s) : VILLEMEJANE Julien\nSalle(s) : Auditorium Palaiseau
+DTEND:20270121T093000Z
+LOCATION:Auditorium Palaiseau
+DTSTART:20270121T080000Z
+SUMMARY:CM Interfaçage numérique (CM)
+UID:ApEdtElv_70788
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : CM Physique du Semiconducteur\nType : Cours magistral\nCode : 6N-073-PHY\nGroupe : Tous les étudiants\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20270120T161500Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20270120T144500Z
+SUMMARY:CM Physique du Semiconducteur (CM)
+UID:ApEdtElv_71526
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : CM Physique du Semiconducteur\nType : Cours magistral\nCode : 6N-073-PHY\nGroupe : Tous les étudiants\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20270127T161500Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20270127T144500Z
+SUMMARY:CM Physique du Semiconducteur (CM)
+UID:ApEdtElv_71527
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : CM Physique du Semiconducteur\nType : Cours magistral\nCode : 6N-073-PHY\nGroupe : Tous les étudiants\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20270203T161500Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20270203T144500Z
+SUMMARY:CM Physique du Semiconducteur (CM)
+UID:ApEdtElv_71528
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : CM Physique du Semiconducteur\nType : Cours magistral\nCode : 6N-073-PHY\nGroupe : Tous les étudiants\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20270210T161500Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20270210T144500Z
+SUMMARY:CM Physique du Semiconducteur (CM)
+UID:ApEdtElv_71529
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : Mathématiques & signal 1\nType : Cours magistral\nCode : 5N-029-SCI\nGroupe : Tous les étudiants\nIntervenant(s) : GOUDAIL François\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20261005T133000Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20261005T120000Z
+SUMMARY:Maths & Signal 1 (CM)
+UID:ApEdtElv_66890
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : CM Traitement du Signal\nType : Cours magistral\nCode : 6N-074-SCI\nGroupe : Tous les étudiants\nSalle(s) : Auditorium Palaiseau
+DTEND:20270118T143000Z
+LOCATION:Auditorium Palaiseau
+DTSTART:20270118T130000Z
+SUMMARY:CM Traitement du Signal (CM)
+UID:ApEdtElv_71649
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : CM Économie et Entreprise - Economie et Entreprise - Classique/IFSBM\nType : Cours magistral\nCode : 6N-031-FHP\nGroupe : Tous les étudiants\nSalle(s) : Auditorium Palaiseau
+DTEND:20270226T111500Z
+LOCATION:Auditorium Palaiseau
+DTSTART:20270226T094500Z
+SUMMARY:CM Économie et Entreprise - Economie et Entreprise - Classique/IFSBM (CM)
+UID:ApEdtElv_70837
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : Forum des sites et parcours - 1A S5 Réunion et Présentation - En Amphi et Audito le matin. - En S2.11 l'après-midi\nType : Séminaire\nCode : N-000-FHP\nGroupe : Tous les étudiants
+DTEND:20261120T163000Z
+DTSTART:20261120T100000Z
+SUMMARY:Forum des sites et parcours - 1A S5 Réunion et Présentation - En Amphi et Audito le matin. - En S2.11 l'après-midi (CM)
+UID:ApEdtElv_70500
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : Mathématiques & signal 1\nType : Cours magistral\nCode : 5N-029-SCI\nGroupe : Tous les étudiants\nIntervenant(s) : GOUDAIL François\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20260914T133000Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20260914T120000Z
+SUMMARY:Maths & Signal 1 (CM)
+UID:ApEdtElv_66887
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : Mathématiques & signal 1\nType : Cours magistral\nCode : 5N-029-SCI\nGroupe : Tous les étudiants\nIntervenant(s) : GOUDAIL François\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20260921T133000Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20260921T120000Z
+SUMMARY:Maths & Signal 1 (CM)
+UID:ApEdtElv_66888
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : Mathématiques & signal 1\nType : Cours magistral\nCode : 5N-029-SCI\nGroupe : Tous les étudiants\nIntervenant(s) : GOUDAIL François\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20260928T133000Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20260928T120000Z
+SUMMARY:Maths & Signal 1 (CM)
+UID:ApEdtElv_66889
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : Optique ondulatoire - Optique physique\nType : Cours magistral\nCode : 5N-025-PHO\nGroupe : Tous les étudiants\nIntervenant(s) : JOSSE Vincent\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20261001T101500Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20261001T084500Z
+SUMMARY:Optique ondulatoire - Optique physique (CM)
+UID:ApEdtElv_66990
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : Optique ondulatoire - Optique physique\nType : Cours magistral\nCode : 5N-025-PHO\nGroupe : Tous les étudiants\nIntervenant(s) : PAPAGIANNOULI Eirini\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20261211T111500Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20261211T094500Z
+SUMMARY:Optique ondulatoire - Optique physique (CM)
+UID:ApEdtElv_66980
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : Optique instrumentale\nType : Cours magistral\nCode : 5N-022-PHO\nGroupe : Tous les étudiants\nIntervenant(s) : DE ROSSI Sébastien\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20260916T133000Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20260916T120000Z
+SUMMARY:Optique instrumentale (CM)
+UID:ApEdtElv_69183
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Matière : Optique instrumentale\nType : Cours magistral\nCode : 5N-022-PHO\nGroupe : Tous les étudiants\nIntervenant(s) : DE ROSSI Sébastien\nSalle(s) : Amphithéâtre Palaiseau
 DTEND:20260923T133000Z
 LOCATION:Amphithéâtre Palaiseau
@@ -212,20 +731,20 @@ SUMMARY:Optique ondulatoire - Optique physique (CM)
 UID:ApEdtElv_66988
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Matière : Optique ondulatoire - Optique physique\nType : Cours magistral\nCode : 5N-025-PHO\nGroupe : Tous les étudiants\nIntervenant(s) : CLÉMENT David\nSalle(s) : Amphithéâtre Palaiseau
-DTEND:20260924T101500Z
-LOCATION:Amphithéâtre Palaiseau
-DTSTART:20260924T084500Z
-SUMMARY:Optique ondulatoire - Optique physique (CM)
-UID:ApEdtElv_66989
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Matière : Colorimétrie\nType : Cours magistral\nCode : 5N-715-PHO\nGroupe : Tous les étudiants\nIntervenant(s) : HEBERT Mathieu\nSalle(s) : Amphithéâtre Palaiseau
 DTEND:20261112T114500Z
 LOCATION:Amphithéâtre Palaiseau
 DTSTART:20261112T094500Z
 SUMMARY:Colorimétrie (CM)
 UID:ApEdtElv_68051
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : Optique ondulatoire - Optique physique\nType : Cours magistral\nCode : 5N-025-PHO\nGroupe : Tous les étudiants\nIntervenant(s) : CLÉMENT David\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20260924T101500Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20260924T084500Z
+SUMMARY:Optique ondulatoire - Optique physique (CM)
+UID:ApEdtElv_66989
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Matière : Colorimétrie\nType : Cours magistral\nCode : 5N-715-PHO\nGroupe : Tous les étudiants\nIntervenant(s) : HEBERT Mathieu\nSalle(s) : Amphithéâtre Palaiseau
@@ -242,14 +761,6 @@ LOCATION:Amphithéâtre Palaiseau
 DTSTART:20261118T130000Z
 SUMMARY:Optique ondulatoire - Optique physique (CM)
 UID:ApEdtElv_67057
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Matière : réunion de lancement du CFA - 1A S5 Réunion et Présentation\nType : Séminaire\nCode : N-000-FHP\nGroupe : Tous les étudiants\nIntervenant(s) : JOSSE Vincent\nSalle(s) : Amphithéâtre Palaiseau
-DTEND:20261015T123000Z
-LOCATION:Amphithéâtre Palaiseau
-DTSTART:20261015T113000Z
-SUMMARY:réunion de lancement du CFA - 1A S5 Réunion et Présentation (CM)
-UID:ApEdtElv_65968
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Matière : Optique ondulatoire - Optique physique\nType : Cours magistral\nCode : 5N-025-PHO\nGroupe : Tous les étudiants\nIntervenant(s) : JOSSE Vincent\nSalle(s) : Amphithéâtre Palaiseau
@@ -300,36 +811,12 @@ SUMMARY:Optique ondulatoire - Optique physique (CM)
 UID:ApEdtElv_66975
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Matière : Optoélectronique\nType : Cours magistral\nCode : 5N-027-SCI\nGroupe : Tous les étudiants\nIntervenant(s) : VILLEMEJANE Julien\nSalle(s) : Amphithéâtre Palaiseau
-DTEND:20261012T133000Z
-LOCATION:Amphithéâtre Palaiseau
-DTSTART:20261012T120000Z
-SUMMARY:Optoélectronique (CM)
-UID:ApEdtElv_67576
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Matière : Optique ondulatoire - Optique physique\nType : Cours magistral\nCode : 5N-025-PHO\nGroupe : Tous les étudiants\nIntervenant(s) : PAPAGIANNOULI Eirini\nSalle(s) : Amphithéâtre Palaiseau
 DTEND:20261113T111500Z
 LOCATION:Amphithéâtre Palaiseau
 DTSTART:20261113T094500Z
 SUMMARY:Optique ondulatoire - Optique physique (CM)
 UID:ApEdtElv_66976
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Matière : Optique ondulatoire - Optique physique\nType : Cours magistral\nCode : 5N-025-PHO\nGroupe : Tous les étudiants\nIntervenant(s) : CLÉMENT David\nSalle(s) : Amphithéâtre Palaiseau
-DTEND:20260911T133000Z
-LOCATION:Amphithéâtre Palaiseau
-DTSTART:20260911T120000Z
-SUMMARY:Optique ondulatoire - Optique physique (CM)
-UID:ApEdtElv_67578
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Matière : Optique ondulatoire - Optique physique\nType : Cours magistral\nCode : 5N-025-PHO\nGroupe : Tous les étudiants\nIntervenant(s) : CLÉMENT David\nSalle(s) : Amphithéâtre Palaiseau
-DTEND:20260910T101500Z
-LOCATION:Amphithéâtre Palaiseau
-DTSTART:20260910T084500Z
-SUMMARY:Optique ondulatoire - Optique physique (CM)
-UID:ApEdtElv_67579
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Matière : Optique ondulatoire - Optique physique\nType : Cours magistral\nCode : 5N-025-PHO\nGroupe : Tous les étudiants\nIntervenant(s) : PAPAGIANNOULI Eirini\nSalle(s) : Amphithéâtre Palaiseau
@@ -364,14 +851,6 @@ SUMMARY:Mathématiques & signal 2 (CM)
 UID:ApEdtElv_68043
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Matière : Mathématiques & signal 1\nType : Cours magistral\nCode : 5N-029-SCI\nGroupe : Tous les étudiants\nIntervenant(s) : GOUDAIL François\nSalle(s) : Amphithéâtre Palaiseau
-DTEND:20261005T133000Z
-LOCATION:Amphithéâtre Palaiseau
-DTSTART:20261005T120000Z
-SUMMARY:Maths & Signal 1 (CM)
-UID:ApEdtElv_66890
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Matière : Colorimétrie\nType : Cours magistral\nCode : 5N-715-PHO\nGroupe : Tous les étudiants\nIntervenant(s) : HEBERT Mathieu\nSalle(s) : Amphithéâtre Palaiseau
 DTEND:20261105T114500Z
 LOCATION:Amphithéâtre Palaiseau
@@ -404,20 +883,20 @@ SUMMARY:Optique instrumentale (CM)
 UID:ApEdtElv_67296
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Matière : Mécanique quantique\nType : Cours magistral\nCode : 5N-024-PHY\nGroupe : Tous les étudiants\nIntervenant(s) : TUALLE BROURI Rosa\nSalle(s) : Amphithéâtre Palaiseau
-DTEND:20261019T133000Z
-LOCATION:Amphithéâtre Palaiseau
-DTSTART:20261019T120000Z
-SUMMARY:Mécanique quantique (CM)
-UID:ApEdtElv_67230
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Matière : Mathématiques & signal 1\nType : Cours magistral\nCode : 5N-029-SCI\nGroupe : Tous les étudiants\nIntervenant(s) : GOUDAIL François\nSalle(s) : Amphithéâtre Palaiseau
 DTEND:20260923T151500Z
 LOCATION:Amphithéâtre Palaiseau
 DTSTART:20260923T134500Z
 SUMMARY:Maths & Signal 1 (CM)
 UID:ApEdtElv_66830
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : Mathématiques & signal 1\nType : Cours magistral\nCode : 5N-029-SCI\nGroupe : Tous les étudiants\nIntervenant(s) : GOUDAIL François\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20260930T151500Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20260930T134500Z
+SUMMARY:Maths & Signal 1 (CM)
+UID:ApEdtElv_66831
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Matière : Optique ondulatoire - Optique physique\nType : Cours magistral\nCode : 5N-025-PHO\nGroupe : Tous les étudiants\nIntervenant(s) : JOSSE Vincent\nSalle(s) : Amphithéâtre Palaiseau
@@ -429,14 +908,6 @@ UID:ApEdtElv_67032
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Matière : Mathématiques & signal 1\nType : Cours magistral\nCode : 5N-029-SCI\nGroupe : Tous les étudiants\nIntervenant(s) : GOUDAIL François\nSalle(s) : Amphithéâtre Palaiseau
-DTEND:20260930T151500Z
-LOCATION:Amphithéâtre Palaiseau
-DTSTART:20260930T134500Z
-SUMMARY:Maths & Signal 1 (CM)
-UID:ApEdtElv_66831
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Matière : Mathématiques & signal 1\nType : Cours magistral\nCode : 5N-029-SCI\nGroupe : Tous les étudiants\nIntervenant(s) : GOUDAIL François\nSalle(s) : Amphithéâtre Palaiseau
 DTEND:20261007T151500Z
 LOCATION:Amphithéâtre Palaiseau
 DTSTART:20261007T134500Z
@@ -444,43 +915,12 @@ SUMMARY:Maths & Signal 1 (CM)
 UID:ApEdtElv_66832
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Matière : Optique ondulatoire - Optique physique\nType : Cours magistral\nCode : 5N-025-PHO\nGroupe : Tous les étudiants\nIntervenant(s) : JOSSE Vincent\nSalle(s) : Amphithéâtre Palaiseau
-DTEND:20261021T133000Z
+DESCRIPTION:Matière : Présentation des sites - 1A S5 Réunion et Présentation\nType : Présentation\nCode : N-000-FHP\nGroupe : Tous les étudiants\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20261015T101500Z
 LOCATION:Amphithéâtre Palaiseau
-DTSTART:20261021T120000Z
-SUMMARY:Optique ondulatoire - Optique physique (CM)
-UID:ApEdtElv_70435
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Matière : Optique ondulatoire - Optique physique\nType : Cours magistral\nCode : 5N-025-PHO\nGroupe : Tous les étudiants\nIntervenant(s) : JOSSE Vincent\nSalle(s) : Amphithéâtre Palaiseau
-DTEND:20261023T101500Z
-LOCATION:Amphithéâtre Palaiseau
-DTSTART:20261023T084500Z
-SUMMARY:Optique ondulatoire - Optique physique (CM)
-UID:ApEdtElv_70436
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Matière : Optique ondulatoire - Optique physique\nType : Cours magistral\nCode : 5N-025-PHO\nGroupe : Tous les étudiants\nIntervenant(s) : CLÉMENT David\nSalle(s) : Amphithéâtre Palaiseau
-DTEND:20260925T101500Z
-LOCATION:Amphithéâtre Palaiseau
-DTSTART:20260925T084500Z
-SUMMARY:Optique ondulatoire - Optique physique (CM)
-UID:ApEdtElv_66969
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Matière : Forum des sites et parcours - 1A S5 Réunion et Présentation - En Amphi et Audito le matin. - En S2.11 l'après-midi\nType : Séminaire\nCode : N-000-FHP\nGroupe : Tous les étudiants
-DTEND:20261120T163000Z
-DTSTART:20261120T100000Z
-SUMMARY:Forum des sites et parcours - 1A S5 Réunion et Présentation - En Amphi et Audito le matin. - En S2.11 l'après-midi (CM)
-UID:ApEdtElv_70500
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Matière : Optique ondulatoire - Optique physique\nType : Cours magistral\nCode : 5N-025-PHO\nGroupe : Tous les étudiants\nIntervenant(s) : CLÉMENT David\nSalle(s) : Amphithéâtre Palaiseau
-DTEND:20260918T101500Z
-LOCATION:Amphithéâtre Palaiseau
-DTSTART:20260918T084500Z
-SUMMARY:Optique ondulatoire - Optique physique (CM)
-UID:ApEdtElv_66968
+DTSTART:20261015T084500Z
+SUMMARY:Présentation des sites - 1A S5 Réunion et Présentation (CM)
+UID:ApEdtElv_70030
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Matière : Optique ondulatoire - Optique physique\nType : Cours magistral\nCode : 5N-025-PHO\nGroupe : Tous les étudiants\nIntervenant(s) : JOSSE Vincent\nSalle(s) : Amphithéâtre Palaiseau
@@ -491,6 +931,14 @@ SUMMARY:Optique ondulatoire - Optique physique (CM)
 UID:ApEdtElv_67035
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Matière : Optique ondulatoire - Optique physique\nType : Cours magistral\nCode : 5N-025-PHO\nGroupe : Tous les étudiants\nIntervenant(s) : JOSSE Vincent\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20261015T083000Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20261015T070000Z
+SUMMARY:Optique ondulatoire - Optique physique (CM)
+UID:ApEdtElv_70032
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Matière : Mathématiques & signal 2\nType : Cours magistral\nCode : 5N-085-SCI\nGroupe : Tous les étudiants\nIntervenant(s) : BOFFETY Matthieu\nSalle(s) : Amphithéâtre Palaiseau
 DTEND:20261102T143000Z
 LOCATION:Amphithéâtre Palaiseau
@@ -499,12 +947,52 @@ SUMMARY:Mathématiques & signal 2 (CM)
 UID:ApEdtElv_68037
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Matière : Présentation de la 2AP - 1A S5 Réunion et Présentation\nType : Présentation\nCode : N-000-FHP\nGroupe : Tous les étudiants\nIntervenant(s) : BOFFETY Matthieu\, MOREAU Julien\nSalle(s) : Amphithéâtre Palaiseau
-DTEND:20261217T115000Z
+DESCRIPTION:Matière : réunion de lancement du CFA - 1A S5 Réunion et Présentation\nType : Séminaire\nCode : N-000-FHP\nGroupe : Tous les étudiants\nIntervenant(s) : JOSSE Vincent\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20261015T123000Z
 LOCATION:Amphithéâtre Palaiseau
-DTSTART:20261217T112000Z
-SUMMARY:Présentation de la 2AP - 1A S5 Réunion et Présentation (CM)
-UID:ApEdtElv_70701
+DTSTART:20261015T113000Z
+SUMMARY:réunion de lancement du CFA - 1A S5 Réunion et Présentation (CM)
+UID:ApEdtElv_65968
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : CM Économie et Entreprise - Economie et Entreprise - Classique/IFSBM\nType : Cours magistral\nCode : 6N-031-FHP\nGroupe : Tous les étudiants\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20270121T114500Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20270121T094500Z
+SUMMARY:CM Économie et Entreprise - Economie et Entreprise - Classique/IFSBM (CM)
+UID:ApEdtElv_70832
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : CM Économie et Entreprise - Economie et Entreprise - Classique/IFSBM\nType : Cours magistral\nCode : 6N-031-FHP\nGroupe : Tous les étudiants\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20270122T111500Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20270122T094500Z
+SUMMARY:CM Économie et Entreprise - Economie et Entreprise - Classique/IFSBM (CM)
+UID:ApEdtElv_70833
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : CM Économie et Entreprise - Economie et Entreprise - Classique/IFSBM\nType : Cours magistral\nCode : 6N-031-FHP\nGroupe : Tous les étudiants\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20270129T111500Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20270129T094500Z
+SUMMARY:CM Économie et Entreprise - Economie et Entreprise - Classique/IFSBM (CM)
+UID:ApEdtElv_70834
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : CM Économie et Entreprise - Economie et Entreprise - Classique/IFSBM\nType : Cours magistral\nCode : 6N-031-FHP\nGroupe : Tous les étudiants\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20270205T111500Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20270205T094500Z
+SUMMARY:CM Économie et Entreprise - Economie et Entreprise - Classique/IFSBM (CM)
+UID:ApEdtElv_70835
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : CM Économie et Entreprise - Economie et Entreprise - Classique/IFSBM\nType : Cours magistral\nCode : 6N-031-FHP\nGroupe : Tous les étudiants\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20270212T111500Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20270212T094500Z
+SUMMARY:CM Économie et Entreprise - Economie et Entreprise - Classique/IFSBM (CM)
+UID:ApEdtElv_70836
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Matière : Optique instrumentale\nType : Cours magistral\nCode : 5N-022-PHO\nGroupe : Tous les étudiants\nIntervenant(s) : DE ROSSI Sébastien\nSalle(s) : Amphithéâtre Palaiseau
@@ -513,54 +1001,6 @@ LOCATION:Amphithéâtre Palaiseau
 DTSTART:20260917T070000Z
 SUMMARY:Optique instrumentale (CM)
 UID:ApEdtElv_67286
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Matière : Mathématiques & signal 1\nType : Cours magistral\nCode : 5N-029-SCI\nGroupe : Tous les étudiants\nIntervenant(s) : GOUDAIL François\nSalle(s) : Amphithéâtre Palaiseau
-DTEND:20260914T133000Z
-LOCATION:Amphithéâtre Palaiseau
-DTSTART:20260914T120000Z
-SUMMARY:Maths & Signal 1 (CM)
-UID:ApEdtElv_66887
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Matière : Mécanique quantique\nType : Cours magistral\nCode : 5N-024-PHY\nGroupe : Tous les étudiants\nIntervenant(s) : TUALLE BROURI Rosa\nSalle(s) : Auditorium Palaiseau
-DTEND:20261109T143000Z
-LOCATION:Auditorium Palaiseau
-DTSTART:20261109T130000Z
-SUMMARY:Mécanique quantique (CM)
-UID:ApEdtElv_70488
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Matière : Mathématiques & signal 2\nType : Cours magistral\nCode : 5N-085-SCI\nGroupe : Tous les étudiants\nIntervenant(s) : PISSONDES Jean-Claude\nSalle(s) : Amphithéâtre Palaiseau
-DTEND:20261118T161500Z
-LOCATION:Amphithéâtre Palaiseau
-DTSTART:20261118T144500Z
-SUMMARY:Mathématiques & signal 2 (CM)
-UID:ApEdtElv_70489
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Matière : Mathématiques & signal 1\nType : Cours magistral\nCode : 5N-029-SCI\nGroupe : Tous les étudiants\nIntervenant(s) : GOUDAIL François\nSalle(s) : Amphithéâtre Palaiseau
-DTEND:20260921T133000Z
-LOCATION:Amphithéâtre Palaiseau
-DTSTART:20260921T120000Z
-SUMMARY:Maths & Signal 1 (CM)
-UID:ApEdtElv_66888
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Matière : Mathématiques & signal 1\nType : Cours magistral\nCode : 5N-029-SCI\nGroupe : Tous les étudiants\nIntervenant(s) : GOUDAIL François\nSalle(s) : Amphithéâtre Palaiseau
-DTEND:20260928T133000Z
-LOCATION:Amphithéâtre Palaiseau
-DTSTART:20260928T120000Z
-SUMMARY:Maths & Signal 1 (CM)
-UID:ApEdtElv_66889
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Matière : Optique ondulatoire - Optique physique\nType : Cours magistral\nCode : 5N-025-PHO\nGroupe : Tous les étudiants\nIntervenant(s) : JOSSE Vincent\nSalle(s) : Amphithéâtre Palaiseau
-DTEND:20261016T101500Z
-LOCATION:Amphithéâtre Palaiseau
-DTSTART:20261016T084500Z
-SUMMARY:Optique ondulatoire - Optique physique (CM)
-UID:ApEdtElv_70354
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Matière : Optique instrumentale\nType : Cours magistral\nCode : 5N-022-PHO\nGroupe : Tous les étudiants\nIntervenant(s) : DE ROSSI Sébastien\nSalle(s) : Amphithéâtre Palaiseau
@@ -577,6 +1017,14 @@ LOCATION:Amphithéâtre Palaiseau
 DTSTART:20261001T070000Z
 SUMMARY:Optique instrumentale (CM)
 UID:ApEdtElv_67288
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : Présentation de la 2AP - 1A S5 Réunion et Présentation\nType : Présentation\nCode : N-000-FHP\nGroupe : Tous les étudiants\nIntervenant(s) : BOFFETY Matthieu\, MOREAU Julien\nSalle(s) : Amphithéâtre Palaiseau
+DTEND:20261217T115000Z
+LOCATION:Amphithéâtre Palaiseau
+DTSTART:20261217T112000Z
+SUMMARY:Présentation de la 2AP - 1A S5 Réunion et Présentation (CM)
+UID:ApEdtElv_70701
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Matière : Mathématiques & signal 1\nType : Cours magistral\nCode : 5N-029-SCI\nGroupe : Tous les étudiants\nIntervenant(s) : GOUDAIL François\nSalle(s) : Amphithéâtre Palaiseau

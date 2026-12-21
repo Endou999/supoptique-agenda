@@ -4,6 +4,20 @@ X-WR-TIMEZONE:Europe/Paris
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
+DESCRIPTION:Matière : Interfaçage Numérique\nType : Travaux pratiques\nCode : 6N-047-SCI\nGroupe : 1A Groupe 4
+DTEND:20270126T120000Z
+DTSTART:20270126T073000Z
+SUMMARY:Interfaçage Numérique (TP)
+UID:ApEdtElv_70743
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : Interfaçage Numérique\nType : Travaux pratiques\nCode : 6N-047-SCI\nGroupe : 1A Groupe 4
+DTEND:20270209T120000Z
+DTSTART:20270209T073000Z
+SUMMARY:Interfaçage Numérique (TP)
+UID:ApEdtElv_70749
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Matière : Présentation TP & sécurité laser - 1A S5 Réunion et Présentation\nType : Présentation\nCode : N-000-FHP\nGroupe : Tous les étudiants\nIntervenant(s) : BALEMBOIS Francois\, BERNARD Fabienne\nSalle(s) : Amphithéâtre Palaiseau
 DTEND:20270108T111500Z
 LOCATION:Amphithéâtre Palaiseau
@@ -12,11 +26,25 @@ SUMMARY:Présentation TP & sécurité laser - 1A S5 Réunion et Présentation (T
 UID:ApEdtElv_70666
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Matière : Optique physique\nType : Travaux pratiques\nCode : 5N-026-PHO\nGroupe : 1A Groupe 4\nIntervenant(s) : DANIAULT Louis\, Jehel Anaël\, MARI Elisa
-DTEND:20261208T121500Z
-DTSTART:20261208T073000Z
-SUMMARY:Optique physique (TP)
-UID:ApEdtElv_69647
+DESCRIPTION:Matière : Optique Semestre 6\nType : Travaux pratiques\nCode : 6N-071-PHO\nGroupe : 1A Groupe 4
+DTEND:20270427T110000Z
+DTSTART:20270427T063000Z
+SUMMARY:Optique Semestre 6 (TP)
+UID:ApEdtElv_70732
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : Interfaçage Numérique\nType : Travaux pratiques\nCode : 6N-047-SCI\nGroupe : 1A Groupe 4
+DTEND:20270305T170000Z
+DTSTART:20270305T123000Z
+SUMMARY:Interfaçage Numérique (TP)
+UID:ApEdtElv_70782
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : Interfaçage Numérique\nType : Travaux pratiques\nCode : 6N-047-SCI\nGroupe : 1A Groupe 4
+DTEND:20270423T160000Z
+DTSTART:20270423T113000Z
+SUMMARY:Interfaçage Numérique (TP)
+UID:ApEdtElv_70783
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Matière : Optique physique\nType : Travaux pratiques\nCode : 5N-026-PHO\nGroupe : 1A Groupe 4\nIntervenant(s) : Honoré Nathan\, MARI Elisa\, Wolf Ricarda
@@ -40,13 +68,6 @@ SUMMARY:Optique physique (TP)
 UID:ApEdtElv_69655
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Matière : Optoélectronique\nType : Travaux pratiques\nCode : 5N-027-SCI\nGroupe : 1A Groupe 4\nIntervenant(s) : BLANCHARD Cédric\, VILLEMEJANE Julien
-DTEND:20260922T111500Z
-DTSTART:20260922T063000Z
-SUMMARY:Optoélectronique (TP)
-UID:ApEdtElv_69516
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Matière : Optique physique\nType : Travaux pratiques\nCode : 5N-026-PHO\nGroupe : 1A Groupe 4\nIntervenant(s) : BERNARD Jeanne\, CARON Lucas\, Honoré Nathan
 DTEND:20260929T111500Z
 DTSTART:20260929T063000Z
@@ -68,11 +89,11 @@ SUMMARY:Optique physique (TP)
 UID:ApEdtElv_69659
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Matière : Optoélectronique\nType : Travaux pratiques\nCode : 5N-027-SCI\nGroupe : 1A Groupe 4\nIntervenant(s) : GAUTHIER DANVE Marie-Céline\, VILLEMEJANE Julien
-DTEND:20261006T111500Z
-DTSTART:20261006T063000Z
-SUMMARY:Optoélectronique (TP)
-UID:ApEdtElv_69518
+DESCRIPTION:Matière : Optique Semestre 6\nType : Travaux pratiques\nCode : 6N-071-PHO\nGroupe : 1A Groupe 4
+DTEND:20270309T120000Z
+DTSTART:20270309T073000Z
+SUMMARY:Optique Semestre 6 (TP)
+UID:ApEdtElv_70721
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Matière : Optoélectronique\nType : Travaux pratiques\nCode : 5N-027-SCI\nGroupe : 1A Groupe 4\nIntervenant(s) : BERNARD Jeanne\, VILLEMEJANE Julien
@@ -80,6 +101,84 @@ DTEND:20261110T121500Z
 DTSTART:20261110T073000Z
 SUMMARY:Optoélectronique (TP)
 UID:ApEdtElv_69523
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : Optoélectronique\nType : Travaux pratiques\nCode : 5N-027-SCI\nGroupe : 1A Groupe 4\nIntervenant(s) : BLANCHARD Cédric\, VILLEMEJANE Julien
+DTEND:20261124T121500Z
+DTSTART:20261124T073000Z
+SUMMARY:Optoélectronique (TP)
+UID:ApEdtElv_69525
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : Optique Semestre 6\nType : Travaux pratiques\nCode : 6N-071-PHO\nGroupe : 1A Groupe 4
+DTEND:20270330T110000Z
+DTSTART:20270330T063000Z
+SUMMARY:Optique Semestre 6 (TP)
+UID:ApEdtElv_70726
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : Optoélectronique\nType : Travaux pratiques\nCode : 5N-027-SCI\nGroupe : 1A Groupe 4\nIntervenant(s) : BONVALET Nathan\, VILLEMEJANE Julien
+DTEND:20261215T121500Z
+DTSTART:20261215T073000Z
+SUMMARY:Optoélectronique (TP)
+UID:ApEdtElv_69528
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : Interfaçage Numérique\nType : Travaux pratiques\nCode : 6N-047-SCI\nGroupe : 1A Groupe 4
+DTEND:20270504T110000Z
+DTSTART:20270504T063000Z
+SUMMARY:Interfaçage Numérique (TP)
+UID:ApEdtElv_70774
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : Optique physique\nType : Travaux pratiques\nCode : 5N-026-PHO\nGroupe : 1A Groupe 4\nIntervenant(s) : DANIAULT Louis\, Jehel Anaël\, MARI Elisa
+DTEND:20261208T121500Z
+DTSTART:20261208T073000Z
+SUMMARY:Optique physique (TP)
+UID:ApEdtElv_69647
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : Optique Semestre 6\nType : Travaux pratiques\nCode : 6N-071-PHO\nGroupe : 1A Groupe 4
+DTEND:20270202T120000Z
+DTSTART:20270202T073000Z
+SUMMARY:Optique Semestre 6 (TP)
+UID:ApEdtElv_70710
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : Optique Semestre 6\nType : Travaux pratiques\nCode : 6N-071-PHO\nGroupe : 1A Groupe 4
+DTEND:20270223T120000Z
+DTSTART:20270223T073000Z
+SUMMARY:Optique Semestre 6 (TP)
+UID:ApEdtElv_70715
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : Optoélectronique\nType : Travaux pratiques\nCode : 5N-027-SCI\nGroupe : 1A Groupe 4\nIntervenant(s) : BLANCHARD Cédric\, VILLEMEJANE Julien
+DTEND:20260922T111500Z
+DTSTART:20260922T063000Z
+SUMMARY:Optoélectronique (TP)
+UID:ApEdtElv_69516
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : Traitement du Signal\nType : Travaux pratiques\nCode : 6N-074-SCI\nGroupe : 1A Groupe 4\nSalle(s) : Salle S2.6
+DTEND:20270421T104500Z
+LOCATION:Salle S2.6
+DTSTART:20270421T063000Z
+SUMMARY:Traitement du Signal (TP)
+UID:ApEdtElv_71715
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : Optoélectronique\nType : Travaux pratiques\nCode : 5N-027-SCI\nGroupe : 1A Groupe 4\nIntervenant(s) : GAUTHIER DANVE Marie-Céline\, VILLEMEJANE Julien
+DTEND:20261006T111500Z
+DTSTART:20261006T063000Z
+SUMMARY:Optoélectronique (TP)
+UID:ApEdtElv_69518
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : Interfaçage Numérique\nType : Travaux pratiques\nCode : 6N-047-SCI\nGroupe : 1A Groupe 4
+DTEND:20270323T120000Z
+DTSTART:20270323T073000Z
+SUMMARY:Interfaçage Numérique (TP)
+UID:ApEdtElv_70761
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Matière : Mathématiques & signal 1\nType : Travaux pratiques\nCode : 5N-029-SCI\nGroupe : 1A Groupe 4\nIntervenant(s) : ARQUES Nathan\, Youlou Rebecca\nSalle(s) : Salle S2.6
@@ -98,17 +197,32 @@ SUMMARY:Maths & Signal 1 (TP)
 UID:ApEdtElv_67566
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Matière : Optoélectronique\nType : Travaux pratiques\nCode : 5N-027-SCI\nGroupe : 1A Groupe 4\nIntervenant(s) : BONVALET Nathan\, VILLEMEJANE Julien
-DTEND:20261215T121500Z
-DTSTART:20261215T073000Z
-SUMMARY:Optoélectronique (TP)
-UID:ApEdtElv_69528
+DESCRIPTION:Matière : Interfaçage Numérique\nType : Travaux pratiques\nCode : 6N-047-SCI\nGroupe : 1A Groupe 4
+DTEND:20270420T110000Z
+DTSTART:20270420T063000Z
+SUMMARY:Interfaçage Numérique (TP)
+UID:ApEdtElv_70766
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Matière : Optoélectronique\nType : Travaux pratiques\nCode : 5N-027-SCI\nGroupe : 1A Groupe 4\nIntervenant(s) : BLANCHARD Cédric\, VILLEMEJANE Julien
-DTEND:20261124T121500Z
-DTSTART:20261124T073000Z
-SUMMARY:Optoélectronique (TP)
-UID:ApEdtElv_69525
+DESCRIPTION:Matière : Optique Semestre 6\nType : Travaux pratiques\nCode : 6N-071-PHO\nGroupe : 1A Groupe 4
+DTEND:20270119T120000Z
+DTSTART:20270119T073000Z
+SUMMARY:Optique Semestre 6 (TP)
+UID:ApEdtElv_70703
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : Traitement du Signal\nType : Travaux pratiques\nCode : 6N-074-SCI\nGroupe : 1A Groupe 4\nSalle(s) : Salle S2.6
+DTEND:20270331T104500Z
+LOCATION:Salle S2.6
+DTSTART:20270331T063000Z
+SUMMARY:Traitement du Signal (TP)
+UID:ApEdtElv_71706
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : Interfaçage Numérique\nType : Travaux pratiques\nCode : 6N-047-SCI\nGroupe : 1A Groupe 4
+DTEND:20270302T120000Z
+DTSTART:20270302T073000Z
+SUMMARY:Interfaçage Numérique (TP)
+UID:ApEdtElv_70755
 END:VEVENT
 END:VCALENDAR

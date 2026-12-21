@@ -28,28 +28,12 @@ SUMMARY:Examen M2 - Mathématiques & signal 2 (Exam)
 UID:ApEdtElv_70650
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Matière : Examen M2 - Mathématiques & signal 2\nType : Examen écrit\nCode : 5N-085-SCI\nGroupe : Tous les étudiants\nSalle(s) : Salle N2.1
-DTEND:20270113T150000Z
-LOCATION:Salle N2.1
-DTSTART:20270113T130000Z
-SUMMARY:Examen M2 - Mathématiques & signal 2 (Exam)
-UID:ApEdtElv_70653
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Matière : Examen Colorimétrie\nType : Examen écrit\nCode : 5N-715-PHO\nGroupe : Tous les étudiants\nSalle(s) : Amphithéâtre Palaiseau\, Auditorium Palaiseau
 DTEND:20270108T140000Z
 LOCATION:Amphithéâtre Palaiseau\, Auditorium Palaiseau
 DTSTART:20270108T130000Z
 SUMMARY:Examen Colorimétrie (Exam)
 UID:ApEdtElv_70498
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Matière : Examen Colorimétrie\nType : Examen écrit\nCode : 5N-715-PHO\nGroupe : Tous les étudiants\nSalle(s) : Salle S2.3\, Salle S2.3A\, Salle S2.3B
-DTEND:20270108T142000Z
-LOCATION:Salle S2.3\, Salle S2.3A\, Salle S2.3B
-DTSTART:20270108T130000Z
-SUMMARY:Examen Colorimétrie (Exam)
-UID:ApEdtElv_70661
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Matière : Examen OO - Optique physique\nType : Examen écrit\nCode : 5N-025-PHO\nGroupe : Tous les étudiants\nSalle(s) : Auditorium Palaiseau\, Amphithéâtre Palaiseau
@@ -60,14 +44,6 @@ SUMMARY:Examen OO - Optique physique (Exam)
 UID:ApEdtElv_70662
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Matière : Examen OO - Optique physique\nType : Examen écrit\nCode : 5N-025-PHO\nGroupe : Tous les étudiants\nSalle(s) : Salle S2.3\, Salle S2.3A\, Salle S2.3B
-DTEND:20270111T154000Z
-LOCATION:Salle S2.3\, Salle S2.3A\, Salle S2.3B
-DTSTART:20270111T130000Z
-SUMMARY:Examen OO - Optique physique (Exam)
-UID:ApEdtElv_70664
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Matière : Examen OI - Optique instrumentale\nType : Examen écrit\nCode : 5N-022-PHO\nGroupe : Tous les étudiants\nSalle(s) : Salle S2.11\, Salle S2.11A\, Salle S2.11B\, Auditorium Palaiseau\, Salle S2.3\, Salle S2.3A\, Salle S2.3B\, Salle S2.9\, Salle S2.9A\, Salle S2.9B
 DTEND:20270112T150000Z
 LOCATION:Salle S2.11\, Salle S2.11A\, Salle S2.11B\, Auditorium Palaiseau\, Salle S2.3\, Salle S2.3A\, Salle S2.3B\, Salle S2.9\, Salle S2.9A\, Salle S2.9B
@@ -76,10 +52,10 @@ SUMMARY:Examen OI - Optique instrumentale (Exam)
 UID:ApEdtElv_70670
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Matière : Examen MQ - Mécanique quantique\nType : Examen écrit\nCode : 5N-024-PHY\nGroupe : Tous les étudiants\nSalle(s) : Amphithéâtre Palaiseau\, Auditorium Palaiseau\, Salle S2.3\, Salle S2.3A\, Salle S2.3B
-DTEND:20270114T150000Z
-LOCATION:Amphithéâtre Palaiseau\, Auditorium Palaiseau\, Salle S2.3\, Salle S2.3A\, Salle S2.3B
-DTSTART:20270114T120000Z
+DESCRIPTION:Matière : Examen MQ - Mécanique quantique\nType : Examen écrit\nCode : 5N-024-PHY\nGroupe : Tous les étudiants\nSalle(s) : Amphithéâtre Palaiseau\, Auditorium Palaiseau
+DTEND:20270114T110000Z
+LOCATION:Amphithéâtre Palaiseau\, Auditorium Palaiseau
+DTSTART:20270114T080000Z
 SUMMARY:Examen MQ - Mécanique quantique (Exam)
 UID:ApEdtElv_70671
 END:VEVENT

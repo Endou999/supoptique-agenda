@@ -4,12 +4,12 @@ X-WR-TIMEZONE:Europe/Paris
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Matière : Fres climat - 1A S5 Réunion et Présentation\nType : Présentation\nCode : N-000-FHP\nGroupe : Tous les étudiants\nSalle(s) : Salle S2.11\, Salle S2.9B\, Salle S2.9
-DTEND:20260907T153000Z
-LOCATION:Salle S2.11\, Salle S2.9B\, Salle S2.9
-DTSTART:20260907T120000Z
-SUMMARY:Fres climat - 1A S5 Réunion et Présentation (Présentation)
-UID:ApEdtElv_68076
+DESCRIPTION:Matière : 2Tonnes - 1A S5 Réunion et Présentation\nType : Présentation\nCode : N-000-FHP\nGroupe : Tous les étudiants\nSalle(s) : Salle S2.9\, Salle S2.18\, Salle S2.3\, Salle S2.3B\, Salle S2.9B
+DTEND:20260908T100000Z
+LOCATION:Salle S2.9\, Salle S2.18\, Salle S2.3\, Salle S2.3B\, Salle S2.9B
+DTSTART:20260908T063000Z
+SUMMARY:2Tonnes - 1A S5 Réunion et Présentation (Présentation)
+UID:ApEdtElv_68077
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Matière : Atelier de prévention aux VSS - Prévention des violences sexuelles et sexistes\nType : Présentation\nCode : 5N-030-FHP\nGroupe : VSS 3\nIntervenant(s) : LESAGE-MATHIEU -  BATIFOIX Anne-Claire\nSalle(s) : Salle S2.18
@@ -20,19 +20,26 @@ SUMMARY:Atelier de prévention aux VSS - Prévention des violences sexuelles et 
 UID:ApEdtElv_69145
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Matière : 2Tonnes - 1A S5 Réunion et Présentation\nType : Présentation\nCode : N-000-FHP\nGroupe : Tous les étudiants\nSalle(s) : Salle S2.3B\, Salle S2.3\, Salle S2.18\, Salle S2.9\, Salle S2.9B
+DESCRIPTION:Matière : 2Tonnes - 1A S5 Réunion et Présentation\nType : Présentation\nCode : N-000-FHP\nGroupe : Tous les étudiants\nSalle(s) : Salle S2.3B\, Salle S2.18\, Salle S2.3\, Salle S2.9\, Salle S2.9B
 DTEND:20260909T100000Z
-LOCATION:Salle S2.3B\, Salle S2.3\, Salle S2.18\, Salle S2.9\, Salle S2.9B
+LOCATION:Salle S2.3B\, Salle S2.18\, Salle S2.3\, Salle S2.9\, Salle S2.9B
 DTSTART:20260909T063000Z
 SUMMARY:2Tonnes - 1A S5 Réunion et Présentation (Présentation)
 UID:ApEdtElv_69210
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Matière : Armistice de 1918 - Catégories concernées : pour tout le monde\nType : Jour férié
-DTEND:20261111T230000Z
-DTSTART:20261110T230000Z
-SUMMARY:Armistice de 1918 - Catégories concernées : pour tout le monde (Jour férié)
-UID:EvtEcole_634
+DESCRIPTION:Matière : Semaine Spécifique - 1A S6 Réunion et Présentation\nType : Séminaire\nCode : N-000-FHP\nGroupe : Tous les étudiants
+DTEND:20270315T163000Z
+DTSTART:20270315T073000Z
+SUMMARY:Semaine Spécifique - 1A S6 Réunion et Présentation (Séminaire)
+UID:ApEdtElv_71865
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : Semaine Spécifique - 1A S6 Réunion et Présentation\nType : Séminaire\nCode : N-000-FHP\nGroupe : Tous les étudiants
+DTEND:20270316T163000Z
+DTSTART:20270316T073000Z
+SUMMARY:Semaine Spécifique - 1A S6 Réunion et Présentation (Séminaire)
+UID:ApEdtElv_71866
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Matière : FORUM DE LA PHOTONIQUE - Catégories concernées : pour tout le monde\nType : Forum
@@ -42,11 +49,39 @@ SUMMARY:FORUM DE LA PHOTONIQUE - Catégories concernées : pour tout le monde (F
 UID:EvtEcole_635
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Matière : Armistice de 1918 - Catégories concernées : pour tout le monde\nType : Jour férié
+DTEND:20261111T230000Z
+DTSTART:20261110T230000Z
+SUMMARY:Armistice de 1918 - Catégories concernées : pour tout le monde (Jour férié)
+UID:EvtEcole_634
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Matière : VACANCES - Catégories concernées : pour tout le monde\nType : Vacances
 DTEND:20270101T230000Z
 DTSTART:20261220T230000Z
 SUMMARY:VACANCES - Catégories concernées : pour tout le monde (Vacances)
 UID:EvtEcole_637
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : Semaine Spécifique - 1A S6 Réunion et Présentation\nType : Séminaire\nCode : N-000-FHP\nGroupe : Tous les étudiants
+DTEND:20270317T163000Z
+DTSTART:20270317T073000Z
+SUMMARY:Semaine Spécifique - 1A S6 Réunion et Présentation (Séminaire)
+UID:ApEdtElv_71867
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : Semaine Spécifique - 1A S6 Réunion et Présentation\nType : Séminaire\nCode : N-000-FHP\nGroupe : Tous les étudiants
+DTEND:20270318T163000Z
+DTSTART:20270318T073000Z
+SUMMARY:Semaine Spécifique - 1A S6 Réunion et Présentation (Séminaire)
+UID:ApEdtElv_71868
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : Semaine Spécifique - 1A S6 Réunion et Présentation\nType : Séminaire\nCode : N-000-FHP\nGroupe : Tous les étudiants
+DTEND:20270319T163000Z
+DTSTART:20270319T073000Z
+SUMMARY:Semaine Spécifique - 1A S6 Réunion et Présentation (Séminaire)
+UID:ApEdtElv_71869
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Matière : Fres climat - 1A S5 Réunion et Présentation\nType : Présentation\nCode : N-000-FHP\nGroupe : Tous les étudiants\nSalle(s) : Salle N2.1\, Salle S2.11
@@ -57,17 +92,9 @@ SUMMARY:Fres climat - 1A S5 Réunion et Présentation (Présentation)
 UID:ApEdtElv_69200
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Matière : 2Tonnes - 1A S5 Réunion et Présentation\nType : Présentation\nCode : N-000-FHP\nGroupe : Tous les étudiants\nSalle(s) : Salle S2.18\, Salle S2.3\, Salle S2.3B\, Salle S2.9B\, Salle S2.9
-DTEND:20260908T100000Z
-LOCATION:Salle S2.18\, Salle S2.3\, Salle S2.3B\, Salle S2.9B\, Salle S2.9
-DTSTART:20260908T063000Z
-SUMMARY:2Tonnes - 1A S5 Réunion et Présentation (Présentation)
-UID:ApEdtElv_69202
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Matière : 2Tonnes - 1A S5 Réunion et Présentation\nType : Présentation\nCode : N-000-FHP\nGroupe : Tous les étudiants\nSalle(s) : Salle S2.18\, Salle S2.3\, Salle S2.3B\, Salle S2.9\, Salle S2.9B
+DESCRIPTION:Matière : 2Tonnes - 1A S5 Réunion et Présentation\nType : Présentation\nCode : N-000-FHP\nGroupe : Tous les étudiants\nSalle(s) : Salle S2.18\, Salle S2.3B\, Salle S2.3\, Salle S2.9\, Salle S2.9B
 DTEND:20260908T153000Z
-LOCATION:Salle S2.18\, Salle S2.3\, Salle S2.3B\, Salle S2.9\, Salle S2.9B
+LOCATION:Salle S2.18\, Salle S2.3B\, Salle S2.3\, Salle S2.9\, Salle S2.9B
 DTSTART:20260908T120000Z
 SUMMARY:2Tonnes - 1A S5 Réunion et Présentation (Présentation)
 UID:ApEdtElv_69205
@@ -205,5 +232,13 @@ DTEND:20270329T220000Z
 DTSTART:20270328T220000Z
 SUMMARY:PAQUES - Catégories concernées : pour tout le monde (Jour férié)
 UID:EvtEcole_640
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Matière : Fres climat - 1A S5 Réunion et Présentation\nType : Présentation\nCode : N-000-FHP\nGroupe : Tous les étudiants\nSalle(s) : Salle S2.9\, Salle S2.11\, Salle S2.9B
+DTEND:20260907T153000Z
+LOCATION:Salle S2.9\, Salle S2.11\, Salle S2.9B
+DTSTART:20260907T120000Z
+SUMMARY:Fres climat - 1A S5 Réunion et Présentation (Présentation)
+UID:ApEdtElv_68074
 END:VEVENT
 END:VCALENDAR
