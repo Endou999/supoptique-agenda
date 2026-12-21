@@ -281,7 +281,12 @@ def get_edt():
             skipped_blacklist += 1
             continue
 
-        key = (ev.begin, ev.end, info["subject"], info["cat"])
+        # Pour les examens, Synapses duplique les créneaux tiers-temps (même début, fin plus tardive).
+        # On regroupe donc sans ev.end afin de ne conserver que la durée standard (la plus courte).
+        if info["cat"] == "EXAM":
+            key = (ev.begin, info["subject"], info["cat"])
+        else:
+            key = (ev.begin, ev.end, info["subject"], info["cat"])
         grouped_events[key].append((ev, info))
 
     if skipped_blacklist > 0:
@@ -292,7 +297,17 @@ def get_edt():
     cal_all = init_calendar(CALENDAR_NAMES.get("ALL", "Emploi du temps"))
 
     total_kept = 0
+    skipped_tiers_temps = 0
     for key, items in grouped_events.items():
+        # Pour les examens avec plusieurs durées au même horaire de début, ne garder que le créneau standard
+        if items[0][1]["cat"] == "EXAM":
+            distinct_ends = {ev.end for ev, _ in items}
+            if len(distinct_ends) > 1:
+                standard_end = min(distinct_ends)
+                standard_items = [(ev, info) for ev, info in items if ev.end == standard_end]
+                skipped_tiers_temps += len(items) - len(standard_items)
+                items = standard_items
+
         total_kept += 1
         first_ev, first_info = items[0]
 
@@ -325,6 +340,9 @@ def get_edt():
         cat = first_info["cat"]
         cals[cat].events.add(clean_ev)
         cal_all.events.add(clean_ev)
+
+    if skipped_tiers_temps > 0:
+        print(f"-> {skipped_tiers_temps} créneau(x) d'examen tiers-temps ignoré(s) (durée standard conservée).")
 
     # Écriture des fichiers .ics
     files_generated = []
